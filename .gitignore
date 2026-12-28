@@ -1,0 +1,20 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment & secrets
+.env
+secrets.h
+
+# Database & uploaded media
+db.sqlite3
+media/
+
+# ML weights & datasets (keep folder placeholders)
+*.pt
+*.pth
+ml/data/*
+!ml/data/.gitkeep
+ml/weights/*
+!ml/weights/.gitkeep
