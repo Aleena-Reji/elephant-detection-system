@@ -1,4 +1,4 @@
-# Elephant Alert System
+# Elephant Detection System
 
 IoT-based elephant detection and alert system (MCA main project).
 

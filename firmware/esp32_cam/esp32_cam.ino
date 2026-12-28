@@ -1,4 +1,4 @@
-// ESP32-CAM skeleton sketch for the Elephant Alert System.
+// ESP32-CAM skeleton sketch for the Elephant Detection System.
 // NOTE: RF-DETR inference runs on the Django server, NEVER on the ESP32.
 // Copy secrets.example.h to secrets.h and fill in your local credentials.
 // Never commit secrets.h.
